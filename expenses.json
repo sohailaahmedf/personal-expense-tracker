@@ -1,0 +1,16 @@
+[
+    {
+        "description": "food",
+        "amount": 150.0
+    },
+    {
+        "description": "transportation",
+        "amount": 50.0
+    },
+    {
+        "amount": 1.0,
+        "description": "bills",
+        "category": "Bills",
+        "date": "2026-11-26"
+    }
+]
